@@ -17,7 +17,7 @@ type iGetFolderHeaders interface {
 
 type GetFolderHeaders struct {
 	CommonHeaders map[string]*string `json:"commonHeaders,omitempty" xml:"commonHeaders,omitempty"`
-	// Workspace ID.
+	// The workspace ID.
 	//
 	// This parameter is required.
 	//
